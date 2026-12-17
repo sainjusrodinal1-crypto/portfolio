@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="fr" data-t="d">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rodinal Sainjus — Étudiant BTS SIO SISR</title>
+<meta name="claude:search" content="Portfolio personnel d’un étudiant en BTS SIO option SISR : présentation, compétences, projets réseau et cybersécurité, parcours, veille technologique et tableau de synthèse E5. Page sombre défilante avec cylindre 3D de projets et frise chronologique. Aussi appelé CV en ligne ou site vitrine étudiant.">
+<meta name="description" content="Portfolio de Rodinal Sainjus, étudiant en BTS SIO option SISR : réseaux, systèmes et cybersécurité.">
+<meta property="og:title" content="Rodinal Sainjus — Portfolio">
+<meta property="og:description" content="Étudiant en BTS SIO option SISR : réseaux, systèmes et cybersécurité.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#about">Aller au contenu</a>
+<i id="pg"></i>
+<div id="cu" aria-hidden="true"></div>
+
+<!-- Chargement -->
+<div id="ld" aria-hidden="true">
+  <div class="ld-name"><span>RODINAL</span><span>SAINJUS</span></div>
+  <div class="ld-bar"><i id="lb"></i></div>
+  <div class="ld-n"><span id="ln">00</span></div>
+</div>
+
+<header>
+  <a href="#top" class="logo" data-short></a>
+  <nav aria-label="Navigation">
+    <a href="#about">À propos</a><a href="#skills">Compétences</a><a href="#works">Projets</a><a href="#parcours">Parcours</a><a href="#e5">Tableau E5</a><a href="#cvs">CV</a><a href="#contact">Contact</a>
+  </nav>
+  <button id="th" aria-label="Changer de thème clair ou sombre">Thème ◐</button>
+</header>
+
+<main id="top">
+  <!-- 1. Hero + révélation « À propos » -->
+  <section class="pin" id="pin">
+    <div class="stick">
+      <div class="layer hero" id="hero">
+        <div class="hero-meta"><span>Portfolio</span><span>BTS SIO · SISR</span><span>Le Mans</span></div>
+        <h1 class="mark" aria-label="Rodinal Sainjus"><span class="l1">RODINAL</span><span class="l2">SAINJUS</span></h1>
+        <div class="orb" aria-hidden="true">
+          <svg viewBox="0 0 260 260"><path id="bp" fill="none" stroke="currentColor" stroke-width="1.4"/><circle id="bd" r="4" fill="currentColor"/></svg>
+          <span>RS</span>
+        </div>
+        <p class="sub" data-role></p>
+        <p class="hint"><i></i>Défile</p>
+      </div>
+      <div class="layer rev" id="rev">
+        <canvas id="cv" aria-hidden="true"></canvas>
+        <div class="about" id="about">
+          <div class="card" id="card">
+            <div class="av">RS</div>
+            <p class="k">01 — À propos</p>
+            <h2>Bonjour.</h2>
+            <p data-about></p>
+          </div>
+          <ul class="facts" id="facts"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Mots défilants -->
+  <section class="words" aria-label="Domaines">
+    <div class="row" aria-hidden="true"></div>
+    <p class="lead" id="lead"></p>
+    <div class="row f" aria-hidden="true"></div>
+    <div class="row" aria-hidden="true"></div>
+  </section>
+
+  <!-- 3. Compétences : bande horizontale 3D -->
+  <section class="strip" id="skills">
+    <div class="stick">
+      <div class="strip-head"><p class="k">02 — Compétences</p><p class="cnt"><b id="sn">01</b> / <span id="st">05</span></p></div>
+      <div class="trk" id="trk"></div>
+      <div class="strip-bar"><i id="sb"></i></div>
+    </div>
+  </section>
+
+  <!-- 4. Projets : cylindre 3D -->
+  <section class="works" id="works">
+    <div class="stick" id="wst">
+      <p class="k works-k">03 — Projets</p>
+      <div class="stage"><div class="cyl" id="cyl" role="group" aria-label="Projets : fais glisser pour tourner"></div></div>
+      <div class="lab" aria-live="polite"><span id="lnum">01</span><b id="ll"></b><small id="lc"></small></div>
+      <ul class="idx" id="idx"></ul>
+      <p class="drag">← Glisse ou utilise les flèches →</p>
+    </div>
+  </section>
+
+  <!-- 5. Parcours : frise -->
+  <section class="svc tl" id="parcours">
+    <p class="k">04 — Parcours</p>
+    <div class="tl-wrap"><i class="tl-line" id="tll"></i><div id="path"></div></div>
+  </section>
+
+  <!-- 6. Tableau E5 -->
+  <section class="svc e5" id="e5">
+    <p class="k">05 — Épreuve E5</p>
+    <h2 class="h2">Tableau de synthèse des réalisations professionnelles</h2>
+    <div class="info" id="e5i"></div>
+    <div class="tw"><table id="e5t"><caption class="sr">Tableau de synthèse E5 : réalisations et compétences mises en œuvre</caption></table></div>
+    <div class="dl"><a href="#" id="xlb" download="TableauCompetence-Sainjus_Rodinal.xlsx">Télécharger le tableau (Excel)</a></div>
+    <p class="k" style="margin-top:28px">Détail des compétences</p>
+    <div id="e5d"></div>
+    <p class="k" style="margin-top:28px">Preuves par compétence (documents du Drive)</p>
+    <div id="e5p"></div>
+  </section>
+
+  <!-- 7. CV -->
+  <section class="svc cvs" id="cvs">
+    <p class="k">06 — Curriculum vitæ</p>
+    <h2 class="h2">Mon CV</h2>
+    <div class="dl"><a href="#" id="cvd" download="CV-Sainjus_Rodinal.pdf">Télécharger mon CV (PDF)</a><a class="o" href="#" id="cvo" target="_blank" rel="noopener">Ouvrir dans un onglet</a></div>
+    <a class="cvp" id="cvp" href="#" target="_blank" rel="noopener" aria-label="Ouvrir le CV en PDF dans un nouvel onglet"><img id="cvi" alt="Aperçu du CV de Rodinal Sainjus" loading="lazy"></a>
+    <p class="fb">Clique sur l’aperçu pour ouvrir le CV en PDF.</p>
+  </section>
+
+  <!-- 8. Contact -->
+  <section class="talk" id="contact">
+    <p class="k">07 — Contact</p>
+    <h2 class="glow">Parlons.</h2>
+    <form id="fm">
+      <input id="fn" aria-label="Ton nom" placeholder="Ton nom" required>
+      <input id="fe" type="email" aria-label="Ton email" placeholder="Ton email" required>
+      <textarea id="fx" rows="4" aria-label="Ton message" placeholder="Ton message" required></textarea>
+      <button class="btn" id="btn" type="submit">Envoyer le message</button>
+    </form>
+    <p class="soc" id="soc"></p>
+    <small>Ou écris à <a id="ml"></a><br>© 2026 <span data-name></span></small>
+  </section>
+</main>
+
+<!-- Fiche projet -->
+<div id="pm" role="dialog" aria-modal="true" aria-labelledby="pt" aria-hidden="true">
+  <button id="px">Fermer</button>
+  <div class="pi">
+    <div class="art" id="pa"><span>Image du projet à venir</span></div>
+    <p class="k" id="py"></p><h3 id="pt"></h3><p id="pd"></p><p class="t" id="pl"></p><div class="pls" id="pls"></div><p class="n" id="pnn"></p>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

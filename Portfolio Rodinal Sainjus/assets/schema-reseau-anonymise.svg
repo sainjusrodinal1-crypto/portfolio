@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="Figtree, Arial, sans-serif">
+  <rect width="960" height="600" fill="#f3f1ec"/>
+  <defs>
+    <style>
+      .z{fill:#fff;stroke:#0b0c0e;stroke-opacity:.25;stroke-width:1.2}
+      .zb{fill:#e3e6ff;stroke:#3d4dff;stroke-width:1.4}
+      .zd{fill:#ece8de;stroke:#8a8577;stroke-width:1.2;stroke-dasharray:5 4}
+      .t{font-size:14px;font-weight:600;fill:#0b0c0e}
+      .s{font-size:11.5px;fill:#2b2d33}
+      .l{stroke:#0b0c0e;stroke-opacity:.45;stroke-width:1.6;fill:none}
+      .gw{font-size:10px;fill:#3d4dff;font-weight:600}
+    </style>
+  </defs>
+
+  <text x="24" y="34" font-size="18" font-weight="800" fill="#0b0c0e">Architecture réseau du site de stage</text>
+  <text x="24" y="54" class="s">Schéma cible simplifié et anonymisé (segmentation par VLAN)</text>
+
+  <!-- Internet + pare-feu -->
+  <rect x="410" y="22" width="140" height="40" rx="20" class="z"/>
+  <text x="480" y="47" text-anchor="middle" class="t">Internet</text>
+  <path d="M480 62 V96" class="l"/>
+  <rect x="395" y="96" width="170" height="58" rx="10" fill="#0b0c0e"/>
+  <text x="480" y="121" text-anchor="middle" font-size="14" font-weight="700" fill="#e9e7e1">Pare-feu</text>
+  <text x="480" y="140" text-anchor="middle" font-size="11" fill="#e9e7e1" opacity=".75">Filtre l’accès à Internet</text>
+
+  <!-- Zones du pare-feu -->
+  <path d="M395 125 H250" class="l"/>
+  <rect x="24" y="92" width="226" height="66" rx="10" class="zd"/>
+  <text x="38" y="116" class="t">VLAN Administratif</text>
+  <text x="38" y="136" class="s">Serveur de gestion, serveur de fichiers,</text>
+  <text x="38" y="151" class="s">postes administratifs</text>
+
+  <path d="M565 112 H710" class="l"/>
+  <rect x="710" y="78" width="226" height="56" rx="10" class="zd"/>
+  <text x="724" y="101" class="t">Zone serveurs publics</text>
+  <text x="724" y="121" class="s">Services exposés (CDI, scolarité)</text>
+
+  <path d="M565 140 C620 140 640 180 710 180" class="l"/>
+  <rect x="710" y="150" width="226" height="62" rx="10" class="zd"/>
+  <text x="724" y="173" class="t">Zone serveurs internes</text>
+  <text x="724" y="193" class="s">Mises à jour, supervision,</text>
+  <text x="724" y="207" class="s">application de scolarité</text>
+
+  <!-- Interco + coeur N3 -->
+  <path d="M480 154 V190" class="l"/>
+  <rect x="385" y="190" width="190" height="34" rx="17" fill="#f6d2b6" stroke="#c98a5c"/>
+  <text x="480" y="212" text-anchor="middle" class="t">VLAN Interco_peda</text>
+  <path d="M480 224 V256" class="l"/>
+  <rect x="380" y="256" width="200" height="52" rx="10" fill="#3d4dff"/>
+  <text x="480" y="279" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Switch principal</text>
+  <text x="480" y="297" text-anchor="middle" font-size="11" fill="#fff" opacity=".85">Relie et route tous les VLAN</text>
+
+  <!-- Liens vers VLAN -->
+  <g class="l">
+    <path d="M400 308 L140 352"/><path d="M430 308 L370 352"/><path d="M530 308 L590 352"/><path d="M560 308 L820 352"/>
+    <path d="M420 308 L120 478"/><path d="M450 308 L330 478"/><path d="M480 308 L540 478"/><path d="M510 308 L750 478"/>
+  </g>
+
+  <!-- Rangée 1 -->
+  <rect x="24" y="352" width="226" height="104" rx="10" class="zb"/>
+  <text x="38" y="375" class="t">VLAN Serveurs</text>
+  <text x="38" y="395" class="s">2 contrôleurs de domaine</text>
+  <text x="38" y="411" class="s">Mises à jour Windows, images</text>
+  <text x="38" y="427" class="s">Impression, numérisation, licences</text>
+  <text x="38" y="443" class="s">Réservation, maintenance…</text>
+
+  <rect x="262" y="352" width="210" height="104" rx="10" class="z"/>
+  <text x="276" y="375" class="t">VLAN Élèves · VLAN Profs</text>
+  <text x="276" y="395" class="s">Postes clients du domaine</text>
+  <text x="276" y="411" class="s">Accès Wi-Fi par bornes</text>
+  <text x="276" y="427" class="s">+ VLAN postes spécifiques</text>
+
+  <rect x="484" y="352" width="210" height="104" rx="10" class="z"/>
+  <text x="498" y="375" class="t">VLAN Management</text>
+  <text x="498" y="395" class="s">2 serveurs physiques, stockage</text>
+  <text x="498" y="411" class="s">Bornes Wi-Fi, onduleurs,</text>
+  <text x="498" y="427" class="s">administration des switches</text>
+
+  <rect x="706" y="352" width="230" height="104" rx="10" class="z"/>
+  <text x="720" y="375" class="t">Portail captif</text>
+  <text x="720" y="395" class="s">Wi-Fi invités avec</text>
+  <text x="720" y="411" class="s">page de connexion, accès isolé</text>
+
+  <!-- Rangée 2 -->
+  <rect x="24" y="478" width="200" height="74" rx="10" class="z"/>
+  <text x="38" y="501" class="t">VLAN Impression</text>
+  <text x="38" y="521" class="s">Imprimantes et copieurs réseau</text>
+
+  <rect x="236" y="478" width="200" height="74" rx="10" class="z"/>
+  <text x="250" y="501" class="t">VLAN Domotique</text>
+  <text x="250" y="521" class="s">Gestion technique du bâtiment</text>
+
+  <rect x="448" y="478" width="200" height="74" rx="10" class="z"/>
+  <text x="462" y="501" class="t">VLAN Migration</text>
+  <text x="462" y="521" class="s">Déplacement des serveurs virtuels</text>
+
+  <rect x="660" y="478" width="276" height="74" rx="10" class="z"/>
+  <text x="674" y="501" class="t">VLAN Stockage</text>
+  <text x="674" y="521" class="s">Stockage partagé des hyperviseurs</text>
+  <text x="674" y="537" class="s"></text>
+
+  <text x="24" y="584" font-size="11" fill="#2b2d33" opacity=".75">Anonymisé : aucune adresse IP, aucun identifiant d’établissement ni nom de serveur réel.</text>
+</svg>
