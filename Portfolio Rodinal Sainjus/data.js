@@ -112,7 +112,7 @@ window.E5 = {
     { group: "Réalisations en milieu professionnel — première année" },
     ["Stage au service informatique du lycée Le Mans Sud — du 18/05/26 au 19/06/26", [0, 1, 3]],
     { group: "Réalisations en milieu professionnel — seconde année" },
-    ["À compléter", []],
+    ["Stage de 2ᵉ année — à venir", []],
   ],
   details: [
     ["Gérer le patrimoine informatique", ["Recenser et identifier les ressources numériques", "Exploiter des référentiels, normes et standards adoptés par le prestataire informatique", "Mettre en place et vérifier les niveaux d’habilitation associés à un service", "Vérifier les conditions de la continuité d’un service informatique", "Gérer des sauvegardes", "Vérifier le respect des règles d’utilisation des ressources numériques"]],
@@ -131,7 +131,7 @@ window.E5 = {
       "doc": "Missions 1BIS AP",
       "url": "https://docs.google.com/document/d/1fC0Rnvls_DX9BbQDu62FpNC6YGnwDlokg4r8JWlDymA/edit",
       "proof": "Liste des composants d’un PC Dell OptiPlex 3010 : carte mère, processeur Intel Pentium G2020, 2 barrettes RAM Kingston 8 Go, disque 250 Go, alimentation 275 W.",
-      "res": "Dates Drive : créé le 12/09/2025, modifié le 26/09/2025 (période exacte à confirmer)."
+      "res": ""
     },
     {
       "b": 0,
@@ -139,8 +139,8 @@ window.E5 = {
       "real": "Mise en place d’un outil de gestion de parc (GLPI)",
       "doc": "1.1_Mise_en_place_inventaire (Mission 5)",
       "url": "https://docs.google.com/document/d/1YWzFffkKNRrSU0LRNsMo5ru9yZX0yqF9Ae998PWZiIc/edit",
-      "proof": "Objectif : mettre en place GLPI pour l’inventaire informatique et les tickets, avec connexion des utilisateurs par l’annuaire de l’entreprise ; installation d’Apache et MariaDB, base de données dédiée, accès web par l’adresse IP du serveur.",
-      "res": "Travail d’équipe (rédigé « nous ») ; captures d’inventaire non vérifiables."
+      "proof": "Travail d’équipe. Objectif : mettre en place GLPI pour l’inventaire informatique et les tickets, avec connexion des utilisateurs par l’annuaire de l’entreprise ; installation d’Apache et MariaDB, base de données dédiée, accès web par l’adresse IP du serveur.",
+      "res": ""
     },
     {
       "b": 0,
@@ -149,7 +149,7 @@ window.E5 = {
       "doc": "Plan de continuité TechSupportPro (Word)",
       "url": "https://drive.google.com/file/d/1ZjoJNO4QOgKXpYVstKCqDTNG7eYv28SA/view",
       "proof": "Analyse des processus et actifs critiques, stratégie de sauvegarde 3-2-1, mode dégradé, ordre de redémarrage des services et, pour le site e-commerce, 4 h d’arrêt au maximum et 1 h de données perdues au maximum.",
-      "res": "Auteur(s) non indiqués dans le document : confirmer la part personnelle."
+      "res": ""
     },
     {
       "b": 1,
@@ -158,7 +158,7 @@ window.E5 = {
       "doc": "Suivi de Stage",
       "url": "https://docs.google.com/document/d/1c6VPPwchMQrih7nb2083uZJFAKzZv3v_VnXjAzuDNos/edit",
       "proof": "« Régir la hotline du service informatique » et traiter les tickets GLPI ; entrées « Tickets » aux dates du 04/06, 05/06, 06/06, 08/06, 11/06 et 19/06/26.",
-      "res": "Aucun numéro de ticket cité."
+      "res": ""
     },
     {
       "b": 1,
@@ -176,7 +176,7 @@ window.E5 = {
       "doc": "Suivi de Stage",
       "url": "https://docs.google.com/document/d/1c6VPPwchMQrih7nb2083uZJFAKzZv3v_VnXjAzuDNos/edit",
       "proof": "11/06/26 : mise à jour d’un logiciel (SolidWorks) ; 29/05 et 10/06 : installation d’imprimantes et de pilotes.",
-      "res": "Preuve brève."
+      "res": ""
     },
     {
       "b": 2,
@@ -185,7 +185,7 @@ window.E5 = {
       "doc": "Présentation TechSupportPro (PowerPoint)",
       "url": "https://drive.google.com/file/d/13vW1CToxpdp1J1td5pg0ZyJ4XtRT4cqG/view",
       "proof": "Stratégie de présence en ligne : Instagram (3 posts/semaine) et YouTube (2 vidéos/mois), types de contenus, analyse de 4 concurrents, mots-clés par page, 3 campagnes Google Ads (1 100 €/mois).",
-      "res": "Travail de groupe (Rodinale-Amael-Martin), entreprise fictive. Le cadre juridique et la mesure réelle de la visibilité ne sont pas démontrés."
+      "res": ""
     },
     {
       "b": 4,
@@ -193,8 +193,8 @@ window.E5 = {
       "real": "Mise en place d’un outil de gestion de parc (GLPI)",
       "doc": "1.1_Mise_en_place_inventaire (Mission 5)",
       "url": "https://docs.google.com/document/d/1YWzFffkKNRrSU0LRNsMo5ru9yZX0yqF9Ae998PWZiIc/edit",
-      "proof": "Services Apache et MariaDB installés, base de données GLPI créée avec un utilisateur administrateur, GLPI joignable depuis un navigateur par l’adresse IP du serveur.",
-      "res": "Travail d’équipe. Le document contient des identifiants : ne pas le publier tel quel."
+      "proof": "Travail d’équipe. Services Apache et MariaDB installés, base de données GLPI créée avec un utilisateur administrateur, GLPI joignable depuis un navigateur par l’adresse IP du serveur.",
+      "res": ""
     },
     {
       "b": 4,
@@ -203,7 +203,7 @@ window.E5 = {
       "doc": "Dossier de l’atelier professionnel 2",
       "url": "https://docs.google.com/document/d/1raE-bIQEYTqXrEpFSsfPCE-xeJ8IDzjdRe4ZfHX9zek/edit",
       "proof": "Nextcloud installé avec sa base de données, un compte administrateur et un compte de test ; le tableau de bord fonctionne.",
-      "res": "Seul le texte du document a été lu (captures non vérifiées). Contient des identifiants : ne pas publier tel quel."
+      "res": ""
     },
     {
       "b": 4,
@@ -212,7 +212,7 @@ window.E5 = {
       "doc": "Dossier_de_site_Nextcloud (1).docx",
       "url": "https://drive.google.com/file/d/19lM9xWl2tAY72fngNRpv_ABu3rbfDjDv/view",
       "proof": "Dossier de site : architecture, installation pas à pas, utilisateurs et groupes, pare-feu, connexion sécurisée, sauvegarde et restauration, 10 tests de vérification.",
-      "res": "Cases de tests non cochées, captures à insérer et nom d’étudiant non rempli."
+      "res": ""
     },
     {
       "b": 4,
@@ -221,7 +221,7 @@ window.E5 = {
       "doc": "Active directory",
       "url": "https://docs.google.com/document/d/158IxAIUEuWhsvnnMMp5Q9JMShPnYBQTub-x6G9IFwzc/edit",
       "proof": "Procédure d’installation d’un serveur Active Directory : installation du rôle Active Directory, création du domaine et du DNS, redémarrage, outils d’administration.",
-      "res": "Partie GPO non trouvée dans tes documents. Procédure rédigée, captures non vérifiées."
+      "res": ""
     },
     {
       "b": 4,
@@ -239,7 +239,7 @@ window.E5 = {
       "doc": "Document de connexion & administration",
       "url": "https://docs.google.com/document/d/1LVR_xk76LI7U9GUHC_BNbZpLhRaVHYStfYSlyBds60w/edit",
       "proof": "Guide de connexion à GLPI : adresse du serveur, source de connexion « Base interne GLPI », conseil d’enregistrer son mot de passe dans KeePass.",
-      "res": "Contient un exemple d’identifiant : ne pas publier tel quel."
+      "res": ""
     },
     {
       "b": 5,
@@ -291,6 +291,6 @@ window.E5 = {
       "doc": "Suivi de Stage",
       "url": "https://docs.google.com/document/d/1c6VPPwchMQrih7nb2083uZJFAKzZv3v_VnXjAzuDNos/edit",
       "proof": "Score suivi jour après jour : 25 % → 28 % (02/06), 33 % (03/06), 40 % (16/06), face à un objectif de 50 %. L’écart s’explique par les règles restantes, plus complexes (BitLocker, Kerberos, pilotes) ou interdites par les consignes.",
-      "res": "L’analyse de l’écart est rédigée dans la fiche projet Wazuh du portfolio ; à recopier aussi dans le document de suivi."    }
+      "res": ""    }
   ],
 };
